@@ -1,0 +1,12 @@
+[submodule "trusting-the-machine-analysis"]
+	path = trusting-the-machine-analysis
+	url = ../trusting-the-machine-analysis
+[submodule "trusting-the-machine-experiment-1"]
+	path = trusting-the-machine-experiment-1
+	url = ../trusting-the-machine-experiment-1
+[submodule "trusting-the-machine-experiment-2"]
+	path = trusting-the-machine-experiment-2
+	url = ../trusting-the-machine-experiment-2
+[submodule "trusting-the-machine-interactive-chatbot"]
+	path = trusting-the-machine-interactive-chatbot
+	url = ../trusting-the-machine-interactive-chatbot
